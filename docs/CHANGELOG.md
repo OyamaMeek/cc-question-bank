@@ -37,6 +37,6 @@
   - `memory/gotchas.md` (+3 / -0)
   - 说明：`Python/` 下的文件按项目规则只在本地保留，不提交；本次只提交 `memory/`、`docs/CHANGELOG.md` 和 `context/` 对话归档。
 
-- **Git 提交**：待提交
+- **Git 提交**：`056368f docs: 记录期末复习汇总重写与双面题解版式`
 
 ---
