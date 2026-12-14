@@ -102,6 +102,6 @@
   - `.agent/visual/`（12 张 PNG 和 1 份记录 `2026-12-14-ipad-pdf.md`）
   - 说明：`Python/` 与 `.agent/` 只在本地，不提交；本次提交 `docs/CHANGELOG.md`、`context/` 对话归档。
 
-- **Git 提交**：待提交
+- **Git 提交**：`525245e docs: 记录复习汇总截图检查与排版修复`
 
 ---
