@@ -70,6 +70,6 @@
   - `memory/progress.md`（更新）
   - 说明：`Python/` 下的文件只在本地保留，不提交；本次提交 `memory/`、`docs/CHANGELOG.md`、`context/` 对话归档。
 
-- **Git 提交**：待提交
+- **Git 提交**：`2b18e26 docs: 记录复习汇总改为 4:3 iPad 横版`
 
 ---
