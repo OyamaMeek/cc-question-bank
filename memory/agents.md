@@ -8,4 +8,5 @@
 - 本地工作目录 `.work/` 存放中间结果，已被 `.gitignore` 排除。
 - C 题库程序核对：Apple clang 17（`-std=c99`），`C/汇总/check_code.py` 用标准库 `html.parser` 取出补全后的程序，编译运行并比对输出；中间文件放在 `.work/c_bank/`。
 - 截图检查：`python3 .work/render_pages.py <pdf> <目录> <页码…>` 按 144 dpi 渲染 PNG，C 题库的截图与记录放在 `.agent/visual/c/`。
+- 桌面应用内置浏览器预览本地 HTML 时不加载相对路径的脚本，排版测量和渲染用 Chrome 无界面模式。
 - 本机没有安装 Markdown 解析库，C 题库排版源 `C/汇总/index.html` 为手工整理，答案由 `build.py` 与 `C/程序设计C复习题.md` 的平台答案逐题比对。
