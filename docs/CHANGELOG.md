@@ -163,6 +163,6 @@
   - `memory/agents.md`、`memory/plan.md`、`memory/progress.md`（更新）
   - 说明：`C/` 与 `.agent/` 只在本地，不提交；本次提交 `memory/`、`docs/CHANGELOG.md`、`context/` 对话归档。
 
-- **Git 提交**：待提交
+- **Git 提交**：`b4d9449 docs: 记录 C 语言复习题截图检查与排版修复`
 
 ---
