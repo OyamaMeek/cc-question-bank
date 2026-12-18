@@ -133,6 +133,6 @@
   - `memory/agents.md` (+2 / -0)、`memory/plan.md` (+22 / -0)、`memory/progress.md` (+8 / -0)、`memory/verify.md` (+5 / -0)
   - 说明：`C/` 下的文件按项目规则只在本地保留，不提交；本次提交 `memory/`、`docs/CHANGELOG.md` 和 `context/` 对话归档。
 
-- **Git 提交**：待提交
+- **Git 提交**：`6c9527e docs: 记录 C 语言复习题 iPad PDF 整理`
 
 ---
