@@ -193,6 +193,6 @@
   - `memory/agents.md`、`memory/plan.md`、`memory/progress.md`、`memory/verify.md`（更新）
   - 说明：`C/` 与 `.work/` 只在本地，不提交；本次提交 `memory/`、`docs/CHANGELOG.md`、`context/` 对话归档。
 
-- **Git 提交**：待提交
+- **Git 提交**：`3b8a620 docs: 记录 C 语言知识清单与按知识点排序版`
 
 ---
