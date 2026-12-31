@@ -218,6 +218,6 @@
   - `memory/agents.md`、`memory/plan.md`、`memory/progress.md`、`memory/verify.md`（更新）
   - 说明：`Math/` 与 `.work/` 只在本地，不提交；本次提交 `memory/`、`docs/CHANGELOG.md`、`context/` 对话归档。
 
-- **Git 提交**：待提交
+- **Git 提交**：`c687eaa docs: 记录积分技巧题一题一页版`
 
 ---
