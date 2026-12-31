@@ -15,3 +15,8 @@
 - `clang -std=c99 -Wall` 编译运行 `.work/c_bank/knowledge_check.c` 输出 `status: ok`：知识卡片中示例程序的注释结果全部核对。
 - `python3 C/汇总/build_review.py` 两份都为 `status: ok`：每页 768×576pt；重点知识页→题目页→解析页依次出现，三页题号一致；题目顺序与知识点顺序一致；重点知识页和题目页不含“答案”；33 个知识点在清单中各出现一次；没有溢出警告和脚本错误。
 - `python3 .work/c_bank/compare_bank.py` 输出 `status: ok`：原题序版重新渲染后逐页文字与 `C/程序设计C复习题.pdf` 相同（只渲染到 `.work`，不覆盖原文件）。
+
+## 积分技巧题（一题一页）PDF
+
+- `node Math/Calculus/汇总/check.mjs` 输出 `status: ok`：解析的中间式子和答案与数值积分、数值求导一致。
+- `python3 Math/Calculus/汇总/build.py` 输出 `status: ok`：92 页，每页 768×576pt；每题的题目页后紧跟解析页，题号一致；题目页不含解析内容，留白不少于 380px；没有公式过宽和内容溢出；跳转链接目标正确。

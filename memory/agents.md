@@ -10,3 +10,4 @@
 - 截图检查：`python3 .work/render_pages.py <pdf> <目录> <页码…>` 按 144 dpi 渲染 PNG，C 题库的截图与记录放在 `.agent/visual/c/`。
 - 桌面应用内置浏览器预览本地 HTML 时不加载相对路径的脚本，排版测量和渲染用 Chrome 无界面模式。
 - 本机没有安装 Markdown 解析库，C 题库排版源 `C/汇总/index.html` 为手工整理，答案由 `build.py` 与 `C/程序设计C复习题.md` 的平台答案逐题比对。
+- 数学题 PDF：KaTeX（`Math/Calculus/汇总/katex`）由 Node.js 预渲染公式，Chrome 无界面模式输出；`check.mjs` 用数值积分核对解析。积分技巧题的最初排版源在 `HappaNotes/.scratch/integral-tricks`，只读取，不修改。
