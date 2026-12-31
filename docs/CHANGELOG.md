@@ -239,6 +239,6 @@
   - `memory/plan.md`、`memory/progress.md`、`memory/gotchas.md`（更新）
   - 说明：`Math/` 与 `.work/` 只在本地，不提交；本次提交 `memory/`、`docs/CHANGELOG.md`、`context/` 对话归档。
 
-- **Git 提交**：待提交
+- **Git 提交**：`bdd10a7 docs: 记录积分技巧题补充技巧讲解`
 
 ---
