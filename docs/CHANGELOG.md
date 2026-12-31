@@ -265,6 +265,6 @@
   - `memory/plan.md`、`memory/progress.md`、`memory/verify.md`（更新）
   - 说明：`C/` 与 `.work/` 只在本地，不提交；本次提交 `memory/`、`docs/CHANGELOG.md`、`context/` 对话归档。
 
-- **Git 提交**：待提交
+- **Git 提交**：`4b0f42f docs: 记录两份 C 语言模拟试卷`
 
 ---
